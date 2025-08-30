@@ -5,3 +5,4 @@ class CourseSerializer(serializers.ModelSerializer):
     class Meta:
         model = Course
         fields = ['id', 'name', 'code', 'description', 'credits']
+        ref_name = 'CoursesCourseSerializer'

@@ -51,6 +51,7 @@ INSTALLED_APPS = [
     'apps.courses',
     'apps.user',
     'django_filters',
+    'drf_yasg',
 ]
 
 MIDDLEWARE = [
@@ -103,12 +104,23 @@ WSGI_APPLICATION = 'school_management_system.wsgi.application'
 #         'PORT': '5432',  # Default port for PostgreSQL
 #     }
 # }
+# DATABASES = {
+#     'default': {
+#         'ENGINE': 'django.db.backends.sqlite3',
+#         'NAME': BASE_DIR / 'db.sqlite3',
+#     }
+# }
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'django-student',        # your database name
+        'USER': 'postgres',      # poyour database user
+        'PASSWORD': '12345',     # your database password
+        'HOST': 'localhost',          # or your database host
+        'PORT': '5432',               # default PostgreSQL port
     }
 }
+
 
 
 

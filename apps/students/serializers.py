@@ -8,3 +8,4 @@ class StudentSerializer(serializers.ModelSerializer):
     class Meta:
         model = Student
         fields = ['first_name', 'last_name', 'email', 'date_of_birth', 'registration_date', 'courses']
+        ref_name = 'CoursesCourseSerializer'

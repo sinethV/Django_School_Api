@@ -13,3 +13,4 @@ class TeacherSerializer(serializers.ModelSerializer):
     class Meta:
         model = Teacher
         fields = ['id', 'first_name', 'last_name', 'email', 'subject', 'date_of_birth', 'hire_date', 'course', 'age']
+        ref_name = 'CoursesCourseSerializer'
